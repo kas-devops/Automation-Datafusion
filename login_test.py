@@ -317,7 +317,7 @@ for user in USERS:
     failed  = list(results.values()).count("FAIL")
     grand_pass += passed
     grand_fail += failed
-    bar = "█" * passed + "░" * failed
+    bar = "" * passed + "" * failed
     print(f"  {name:<18} ({role:<14})  {bar}  {passed}/{len(results)} PASS")
 
 print("=" * 62)
